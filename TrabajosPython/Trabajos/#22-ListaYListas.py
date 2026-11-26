@@ -5,9 +5,9 @@ n = 0
 
 while True:
     try:
-        nums = int(input("Ingresa la cantidad de números a ingresar (>1): "))
+        nums = int(input("Ingresa la cantidad de números a ingresar (>=1): "))
         while nums < 1 :
-            nums = int(input("Ingresa la cantidad de números a ingresar (>1): "))
+            nums = int(input("ERROR: Ingresa la cantidad de números a ingresar (>=1): "))
         break
     except ValueError:
         print("ERROR: Ingresa solo números enteros.")

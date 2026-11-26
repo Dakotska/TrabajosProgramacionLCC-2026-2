@@ -9,9 +9,9 @@ nombre = ""
 
 while True:
     try:
-        numsCalif = int(input("Ingresa la cantidad de números a ingresar (>1): "))
+        numsCalif = int(input("Ingresa la cantidad de números a ingresar (>=1): "))
         while numsCalif < 1 :
-            numsCalif = int(input("Error: Ingresa la cantidad de números a ingresar (>1): "))
+            numsCalif = int(input("Error: Ingresa la cantidad de números a ingresar (>=1): "))
         break
     except ValueError:
         print("ERROR: Ingresa solo números enteros.")
@@ -47,6 +47,6 @@ for j in range(len(listaAlumnos)):
 if len(listaSobresalientes) > 0:
     print("El promedio es de", promedio)
     for k in range(len(listaSobresalientes)):
-        print(f"Alumno {k+1}: {nombresSobre[k]} {listaSobresalientes[k]}")
+        print(f"Alumno sobresaliente {k+1}: {nombresSobre[k]} {listaSobresalientes[k]}")
 else:
     print("No hubo alumnos sobresalientes.")

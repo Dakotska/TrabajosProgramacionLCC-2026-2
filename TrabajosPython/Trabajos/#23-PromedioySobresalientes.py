@@ -6,9 +6,9 @@ promedio = 0
 
 while True:
     try:
-        numsCalif = int(input("Ingresa la cantidad de números a ingresar (mayor a 0): "))
+        numsCalif = int(input("Ingresa la cantidad de números a ingresar (>=1): "))
         while numsCalif < 1:
-            numsCalif = int(input("ERROR: Ingresa una cantidad mayor a 0: "))
+            numsCalif = int(input("ERROR: Ingresa la cantidad de números a ingresar (>=1):"))
         
         break 
     except ValueError:
